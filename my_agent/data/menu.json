@@ -1,0 +1,6 @@
+[
+  {"name": "Latte", "price": 5.25, "vegan": false},
+  {"name": "Green tea", "price": 3.75, "vegan": true},
+  {"name": "Butter croissant", "price": 4.25, "vegan": false},
+  {"name": "Banana bread", "price": 4.75, "vegan": true}
+]
